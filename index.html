@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Image Gallery</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>My Image Gallery</h1>
+        <div class="gallery">
+            
+            <img src="images/photo1.jpg"onclick="openImage(this.src)">
+            <img src="images/photo2.jpg" onclick="openImage(this.src)">
+            <img src="images/photo3.jpg"onclick="openImage(this.src)">
+            <img src="images/photo4.jpg" onclick="openImage(this.src)">
+            <img src="images/photo5.jpg" onclick="openImage(this.src)">
+            <img src="images/photo6.jpg" onclick="openImage(this.src)">
+            <img src="images/photo7.jpg" onclick="openImage(this.src)">
+        </div>
+        <div id="lightbox">
+           <button onclick="prevImage()">⬅</button>
+           <img id="bigImage">
+           <button onclick="nextImage()">➡</button>
+           <button class="close-btn" onclick="closeImage()">✖</button>
+        </div>
+        <script src="script.js"></script>
+        
+    </body>
+</html>
+  
